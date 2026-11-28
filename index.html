@@ -922,13 +922,47 @@
             <div class="editorial-panel p-6 space-y-5">
               <div class="panel-header flex flex-wrap items-center justify-between gap-3">
                 <div>
-                  <h2 class="text-lg font-extrabold text-[#f3f5f8]">نقشه ۳۰ روزه ساخت بنیان مالی شرکتی و صنعتی</h2>
-                  <p class="text-sm text-[#848f9f] mt-1">برای دوام و درخشش در دپارتمان تأمین مالی (هم‌پوشان با دروس دانشگاه و ترید)</p>
+                  <h2 class="text-lg font-extrabold text-[#f3f5f8]">نقشه جامع دانش مالی و تأمین مالی</h2>
+                  <p class="text-sm text-[#848f9f] mt-1">تجمیع کامل ویس‌های مدیر (گزارش امکان‌سنجی <span class="mono-badge">FS</span> و ۶ سبد ابزارهای تأمین مالی) + بنیان پایه و تمرین کدال</p>
                 </div>
-                <span id="fin-roadmap-progress" class="kpi-number meta-chip px-3 py-1.5 rounded-lg text-xs font-bold shrink-0">0/8 تکمیل</span>
+                <span id="fin-roadmap-progress" class="kpi-number meta-chip px-3 py-1.5 rounded-lg text-xs font-bold shrink-0">0/22 تکمیل</span>
               </div>
+              <div class="progress-track" aria-hidden="true">
+                <div id="fin-roadmap-bar" class="progress-fill" style="transform: scaleX(0);"></div>
+              </div>
+              <div id="fin-filter-pills" class="flex flex-nowrap overflow-x-auto no-scrollbar sm:flex-wrap gap-1.5 max-w-full pb-0.5" role="group" aria-label="فیلتر دسته‌های دانش مالی"></div>
               <div id="finance-roadmap-list" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
             </div>
+
+            <details class="editorial-panel p-5 sm:p-6">
+              <summary class="cursor-pointer select-none min-h-[44px] flex items-center justify-between gap-3">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="px-2.5 py-0.5 rounded-md bg-[#10b981]/12 border border-[#10b981]/30 text-[#34d399] text-xs font-bold">نکات مشاوره تخصصی</span>
+                  <span class="text-sm sm:text-base font-bold text-[#f3f5f8]">قواعد اجرایی کدال، هشدار طرح توجیهی، اکسل و منابع قفل‌شده (ضد کمال‌گرایی)</span>
+                </div>
+                <span class="summary-chevron text-[#848f9f] shrink-0" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+                </span>
+              </summary>
+              <div class="pt-4 mt-4 border-t border-white/[0.07] grid grid-cols-1 md:grid-cols-2 gap-3.5 text-sm">
+                <div class="editorial-block p-4 space-y-1.5">
+                  <div class="text-xs font-bold text-[#34d399]">۱. منابع پایه قفل‌شده (بدون FOMO)</div>
+                  <p class="text-xs text-[#bcc5d3] leading-relaxed"><strong class="text-[#f3f5f8]">کتاب پایه:</strong> «مدیریت مالی نوین» استفان راس — فقط <strong class="text-[#f3f5f8]">جلد اول</strong> برای شروع کافی است (۳ صورت مالی، TVM، هزینه سرمایه، همبستگی، CAPM). <strong class="text-[#f3f5f8]">ارزش‌گذاری:</strong> دوره ۱۶ جلسه‌ای <span class="ltr-token">Valuation Class</span> آسوات داموداران در یوتیوب (DCF و P/E).</p>
+                </div>
+                <div class="editorial-block p-4 space-y-1.5">
+                  <div class="text-xs font-bold text-[#fbbf24]">۲. پروتکل تمرین دستی کدال (بدون AI)</div>
+                  <p class="text-xs text-[#bcc5d3] leading-relaxed">تمام مراحل را شخصاً انجام بده و به هوش مصنوعی نسپار. <strong class="text-[#f3f5f8]">فیلتر شرکت تمرین:</strong> ۱۰ سال صورت مالی، اندازه متوسط حدود ۷۰۰ میلیارد تومان (معیار: چک کردن ارزش بازار <strong class="text-[#f3f5f8]">فجهان</strong>)، بدون صادرات گسترده (حذف تسعیر ارز)، بدون صورت مالی تلفیقی (حذف زیرمجموعه‌ها) + مطالعه اجباری <strong class="text-[#f3f5f8]">گزارش مدیریت</strong> و <strong class="text-[#f3f5f8]">گزارش حسابرس</strong> (منشأ دقیق درآمد عملیاتی).</p>
+                </div>
+                <div class="editorial-block p-4 space-y-1.5">
+                  <div class="text-xs font-bold text-[#fbbf24]">۳. هشدار تحلیل طرح توجیهی (FS)</div>
+                  <p class="text-xs text-[#bcc5d3] leading-relaxed">IRR، NPV، هزینه سرمایه و طرح توجیهی به هم متصل‌اند؛ اما <strong class="text-[#f3f5f8]">طرح توجیهی هر شرکتی ارزش تحلیل ندارد</strong>. بسیاری از طرح‌ها صرفاً برای تأمین نقدینگی و ورود پول نوشته می‌شوند و پشتوانه عملیاتی واقعی (مثل راه‌اندازی خط تولید) ندارند.</p>
+                </div>
+                <div class="editorial-block p-4 space-y-1.5">
+                  <div class="text-xs font-bold text-[#34d399]">۴. مدل‌سازی اکسل و واقعیت بازار پول ایران</div>
+                  <p class="text-xs text-[#bcc5d3] leading-relaxed"><strong class="text-[#f3f5f8]">مدل‌سازی:</strong> وابسته به تسلط حسابداری است؛ حتماً یک <strong class="text-[#f3f5f8]">Sheet مجزا برای متغیرهای ثابت</strong> (تورم، مالیات و مفروضات کلان) بساز. <strong class="text-[#f3f5f8]">بازار پول ایران:</strong> هنوز مانند کشورهای توسعه‌یافته عمومی و فراگیر نشده، پس تحلیل همبستگی را واقع‌بینانه ببین.</p>
+                </div>
+              </div>
+            </details>
 
             <div class="editorial-panel p-6 space-y-4">
               <div class="panel-header">
@@ -1792,15 +1826,41 @@
       { name: '۴. ثروت و مهارت کمیاب', score: 4, max: 10, note: 'تثبیت پایه مالی (سپر ۲۱ م.ت) + اتمام ۲۹ جلسه خاکستر + معدل بالای ۱۷ دانشگاه' },
     ];
 
+    const FINANCE_CATEGORIES = [
+      { id: 'all', label: 'همه تسک‌ها' },
+      { id: 'fs', label: 'فوری • امکان‌سنجی (FS)' },
+      { id: 'tools', label: '۶ سبد ابزارهای تأمین مالی' },
+      { id: 'foundation', label: 'بنیان پایه، کدال و مشاوره' },
+    ];
+
     const FINANCE_ROADMAP = [
-      { id: 'fr1', layer: 'لایه ۱ (روز ۱–۷)', title: 'سه‌گانه صورت‌های مالی (ترازنامه، سود و زیان، جریان وجوه نقد)', desc: 'فهم ارتباط بین صورت‌ها و نسبت‌های نقدینگی، اهرم و سودآوری.' },
-      { id: 'fr2', layer: 'لایه ۱ (روز ۱–۷)', title: 'خواندن گزارش‌های واقعی کدال (شرکت صنعتی)', desc: 'استخراج حاشیه سود ناخالص، سرمایه در گردش و بدهی بانکی یک شرکت بورسی.' },
-      { id: 'fr3', layer: 'لایه ۲ (روز ۸–۱۵)', title: 'ارزش زمانی پول (TVM)، NPV و IRR', desc: 'تسلط کامل بر نرخ تنزیل و تصمیم‌گیری پذیرش یا رد پروژه.' },
-      { id: 'fr4', layer: 'لایه ۲ (روز ۸–۱۵)', title: 'هزینه سرمایه (WACC)، CAPM و ساختار سرمایه', desc: 'محاسبه هزینه بدهی پس از مالیات و هزینه حقوق صاحبان سهام.' },
-      { id: 'fr5', layer: 'لایه ۳ (روز ۱۶–۲۵)', title: 'مدل‌سازی ۳ صورت مالی در اکسل (3-Statement Model)', desc: 'اتصال فرمولی مفروضات فروش و بهای تمام‌شده به ترازنامه و جریان نقد.' },
-      { id: 'fr6', layer: 'لایه ۳ (روز ۱۶–۲۵)', title: 'ساختار طرح توجیهی، نقطه سر‌به‌سر و تحلیل حساسیت', desc: 'تحلیل توجیه اقتصادی پروژه صنعتی برای تأمین مالی بانکی یا سرمایه‌گذار.' },
-      { id: 'fr7', layer: 'لایه ۴ (روز ۲۶–۳۰)', title: 'ارزش‌گذاری تنزیل جریان نقد (DCF) و ضرایب P/E', desc: 'محاسبه ارزش پایانی (Terminal Value) و تحلیل ارزش منصفانه.' },
-      { id: 'fr8', layer: 'لایه ۴ (روز ۲۶–۳۰)', title: 'همبستگی بازار پول، سرمایه و ریسک در ایران', desc: 'اتصال نرخ بهره بانکی و تورم به تأمین مالی شرکتی و پرایس‌اکشن.' },
+      // ویس ۲ مدیر: گزارش امکان‌سنجی (Feasibility Study - FS) — اولویت فوری
+      { id: 'fr6', cat: 'fs', urgent: true, layer: 'فوری • ویس ۲ (امکان‌سنجی FS)', title: 'ساختار استاندارد گزارش امکان‌سنجی (FS) برای وام و دیدگاه غالب بازار', desc: 'بررسی اینکه وقتی مشتری برای دریافت وام مراجعه می‌کند، گزارش FS چه بخش‌هایی باید داشته باشد و دیدگاه غالب مشاوران در ایران چیست (آماده‌سازی برای جلسه با مدیر).' },
+      { id: 'fs2', cat: 'fs', urgent: true, layer: 'فوری • ویس ۲ (امکان‌سنجی FS)', title: 'مطالعات بازار (Market Study) در گزارش امکان‌سنجی', desc: 'روش برآورد میزان عرضه و تقاضای محصول، شکاف بازار، سهم بازار و جمع‌آوری داده‌های واقعی بازار برای طرح توجیهی.' },
+      { id: 'fs3', cat: 'fs', urgent: true, layer: 'فوری • ویس ۲ (امکان‌سنجی FS)', title: 'مطالعات فنی (Technical Study): افزایش تولید، ماشین‌آلات و تطابق با خط تولید در ایران', desc: 'بررسی نیاز به دستگاه جدید برای افزایش تولید، همخوانی دستگاه با خط تولید فعلی و امکان‌سنجی وجود و تأمین این استاندارد/فناوری در ایران.' },
+      { id: 'fr3', cat: 'fs', urgent: true, layer: 'فوری • ویس ۲ + مشاوره (امکان‌سنجی FS)', title: 'مطالعات مالی FS: محاسبه و کارکرد واقعی NPV و IRR + تشخیص طرح‌های صوری', desc: 'تسلط کامل بر فرمول و کارکرد تصمیم‌گیری NPV و IRR؛ همراه با هشدار مشاوره: تفکیک طرح توجیهی واقعی (دارای خط تولید عملیاتی) از طرح‌های صوری صرفاً برای جذب نقدینگی.' },
+
+      // ویس ۱ مدیر: ۶ سبد ابزارهای تأمین مالی + محتوای سایت
+      { id: 'ft1', cat: 'tools', layer: 'سبد ۱ • بانکی و زنجیره تأمین (ویس ۱)', title: 'تسلط و تشریح فکتورینگ (Factoring) و اوراق گام', desc: 'کالبدشکافی مکانیسم، کاربرد، هزینه و جایگاه فکتورینگ و اوراق گام در تأمین سرمایه در گردش زنجیره تأمین ایران + آماده برای سایت.' },
+      { id: 'ft2', cat: 'tools', layer: 'سبد ۱ • بانکی و زنجیره تأمین (ویس ۱)', title: 'تسلط و تشریح برات الکترونیکی و برات سپامی', desc: 'شناخت دقیق تفاوت و سازوکار اجرایی برات الکترونیکی و برات سپامی (سامانه سپام) در نظام بانکی ایران.' },
+      { id: 'ft3', cat: 'tools', layer: 'سبد ۱ • بانکی و زنجیره تأمین (ویس ۱)', title: 'تسلط و تشریح اعتبارات اسنادی (LC داخلی و خارجی)', desc: 'بررسی انواع LC، مراحل گشایش، تعهدات بانک و نقش اعتبارات اسنادی در تأمین مالی خرید و واردات.' },
+      { id: 'ft4', cat: 'tools', layer: 'سبد ۲ • معماری تصمیم (ویس ۱)', title: 'تفاوت تأمین مالی پروژه‌ای (Project Finance) با شرکتی (Corporate Finance)', desc: 'تشریح کامل تفاوت ساختاری دو مدل و ساخت ماتریس تصمیم: به کدام شرکت تأمین مالی پروژه‌ای و به کدام یک تأمین مالی شرکتی پیشنهاد بدهیم.' },
+      { id: 'ft5', cat: 'tools', layer: 'سبد ۳ • بازار سرمایه (ویس ۱)', title: 'کارکرد واقعی بورس و چرایی بورسی شدن شرکت‌ها', desc: 'پاسخ شفاف و ساختارمند به دو سؤال کلیدی: اصلاً کارکرد بورس چیست و یک شرکت چرا و چه زمانی باید بورسی شود (IPO / افزایش سرمایه).' },
+      { id: 'ft6', cat: 'tools', layer: 'سبد ۳ • بازار سرمایه (ویس ۱)', title: 'اوراق بازار سرمایه: مرابحه و خانواده اوراق صکوک', desc: 'تشریح مکانیسم انتشار، ارکان و تفاوت اوراق مرابحه و سایر اوراق صکوک (اجاره، استصناع، سلف، منفعت) در بازار سرمایه ایران.' },
+      { id: 'ft7', cat: 'tools', layer: 'سبد ۴ • تأمین مالی نوین (ویس ۱)', title: 'تأمین مالی جمعی (Crowdfunding)', desc: 'شناخت سازوکار سکوهای کرادفاندینگ، سقف تأمین مالی، شرایط پذیرش طرح‌ها و مزایا/محدودیت‌های آن در ایران.' },
+      { id: 'ft8', cat: 'tools', layer: 'سبد ۵ • منابع توسعه‌ای (ویس ۱)', title: 'تأمین مالی از محل صندوق توسعه ملی', desc: 'بررسی ضوابط، اولویت‌های سرمایه‌گذاری، عاملیت بانکی و مسیر عملی دریافت تسهیلات ارزی/ریالی از صندوق توسعه ملی.' },
+      { id: 'ft9', cat: 'tools', layer: 'سبد ۶ • تأمین مالی خارجی (ویس ۱)', title: 'یوزانس (Usance) و فاینانس (Finance) در تأمین مالی خارجی', desc: 'تفاوت دقیق یوزانس و فاینانس و بررسی مسیرهای عملی انجام تأمین مالی خارجی (ساید مورد علاقه و اولویت استراتژیک مدیر).' },
+      { id: 'ft10', cat: 'tools', layer: 'سبد ۶ • تأمین مالی خارجی (ویس ۱)', title: 'گشایش خط اعتباری خارجی (Foreign Credit Line)', desc: 'بررسی ساختار، پیش‌نیازها و چگونگی باز کردن خط اعتباری خارجی برای تأمین مالی پروژه‌های صنعتی.' },
+      { id: 'ft11', cat: 'tools', layer: 'سبد ۶ • تأمین مالی خارجی (ویس ۱)', title: 'فروش و انتشار اوراق در خارج (افق پساتحریم)', desc: 'شناخت ساختار انتشار اوراق در بازارهای بین‌المللی برای هدف‌گذاری بلندمدت دپارتمان در دوران پساتحریم.' },
+      { id: 'ft12', cat: 'tools', layer: 'خروجی تحویلی مدیر و سایت (ویس ۱)', title: 'یک‌کاسه کردن ۴۰–۵۰ ابزار تأمین مالی و دیدگاه‌های غالب', desc: 'تجمیع، دسته‌بندی و تشریح دقیق همه ابزارهای تأمین مالی در یک سند مرجع جهت ارسال به مدیر و استفاده مستقیم در محتوای سایت.' },
+
+      // مشاوره ۶ محوره دوست + بنیان پایه ۳۰ روزه
+      { id: 'fr1', cat: 'foundation', layer: 'بنیان پایه • منبع اصلی (مشاوره محور ۱)', title: 'مطالعه جلد ۱ کتاب «مدیریت مالی نوین» استفان راس', desc: 'تسلط پایه‌ای بر سه‌گانه صورت‌های مالی، ارزش زمانی پول (TVM)، هزینه سرمایه (WACC)، قضایای همبستگی و مدل CAPM (جلد اول برای شروع کافی است).' },
+      { id: 'fr2', cat: 'foundation', layer: 'تمرین عملی کدال • بدون AI (مشاوره محور ۲)', title: 'دانلود و تحلیل دستی ۱۰ سال صورت مالی یک شرکت متوسط در کدال', desc: 'کاملاً دستی و بدون سپردن به AI. معیار شرکت: ارزش بازار متوسط حدود ۷۰۰ میلیارد تومان (معیار دقیق: هم‌وزن فجهان)، بدون صادرات گسترده (حذف تسعیر ارز)، بدون صورت مالی تلفیقی.' },
+      { id: 'fr4', cat: 'foundation', layer: 'تمرین عملی کدال • اسناد مکمل (مشاوره محور ۲)', title: 'خوانش گزارش مدیریت، گزارش حسابرس و تقویم گزارش‌های کدال', desc: 'مطالعه اجباری گزارش مدیریت و گزارش حسابرس (برای کشف منشأ دقیق درآمدهای عملیاتی و زیرمجموعه‌ها) + شناخت انواع گزارش‌ها، تاریخ انتشار و سال مالی شرکت منتخب.' },
+      { id: 'fr5', cat: 'foundation', layer: 'مدل‌سازی اکسل (مشاوره محور ۴)', title: 'مدل‌سازی ۳ صورت مالی با Sheet مجزای متغیرهای ثابت (Assumptions)', desc: 'تقویت حسابداری پایه + طراحی یک شیت مجزا در اکسل برای متغیرهای ثابت (نرخ تورم، نرخ مالیات و مفروضات کلان) و اتصال فرمولی به ترازنامه، سود و زیان و جریان نقد.' },
+      { id: 'fr7', cat: 'foundation', layer: 'ارزش‌گذاری • داموداران (مشاوره محور ۶)', title: 'مشاهده دوره ۱۶ جلسه‌ای Valuation Class آسوات داموداران (YouTube)', desc: 'تسلط استاندارد بر روش‌های اصلی ارزش‌گذاری (تنزیل جریان نقد DCF و ضرایب P/E) از طریق دوره ۱۶ جلسه‌ای استاد داموداران با قانون هضم ۱:۱.' },
+      { id: 'fr8', cat: 'foundation', layer: 'کلان ایران (مشاوره محور ۵)', title: 'تحلیل واقع‌بینانه بازار پول، سرمایه و ریسک در ایران', desc: 'درک ساختار غیرعمومی بازار پول ایران و اثر نرخ بهره بانکی و تورم بر هزینه تأمین مالی شرکتی و تصمیمات سرمایه‌گذاری.' },
     ];
 
     const MEHR_1405_COURSES = [
@@ -1879,7 +1939,7 @@
             { id: 't3', text: 'کلاس برنامه‌ریزی مالیاتی (۱۷:۰۵) + ۱۵د مرور قبل کلاس', domain: 'دانشگاه', done: false }
           ]
         },
-        finRoadmapDone: {}, workDeliverables: [], uniPassedUnits: 91,
+        finRoadmapDone: {}, finFilter: 'all', workDeliverables: [], uniPassedUnits: 91,
         kpis: { videos: 2, chapters: 2, backtests: 2 },
         archive: [{ id: 'a1', title: 'ایده‌های جانبی و لینک‌های متفرقه تا ۲۸ اسفند' }],
         finance: { installments: Array(10).fill(false), tuitionMehr: false, tuitionBahman: false },
@@ -2251,25 +2311,67 @@
 
     // WORKSPACE 2: DOMAINS
     function renderFinanceDomain() {
-      let done = 0;
+      const totalDone = FINANCE_ROADMAP.filter(item => !!state.finRoadmapDone[item.id]).length;
+      const activeFilter = state.finFilter || 'all';
+
+      document.getElementById('fin-roadmap-progress').textContent = `${totalDone}/${FINANCE_ROADMAP.length} تکمیل`;
+      const finBar = document.getElementById('fin-roadmap-bar');
+      if (finBar) finBar.style.transform = `scaleX(${FINANCE_ROADMAP.length ? totalDone / FINANCE_ROADMAP.length : 0})`;
+
+      const pillsBox = document.getElementById('fin-filter-pills');
+      if (pillsBox) {
+        pillsBox.innerHTML = FINANCE_CATEGORIES.map(cat => {
+          const catItems = cat.id === 'all' ? FINANCE_ROADMAP : FINANCE_ROADMAP.filter(x => x.cat === cat.id);
+          const catDone = catItems.filter(x => !!state.finRoadmapDone[x.id]).length;
+          const active = activeFilter === cat.id;
+          return `<button type="button" data-fin-cat="${cat.id}" aria-pressed="${active}" class="fin-cat-pill btn-tactile hover-surface shrink-0 whitespace-nowrap min-h-[40px] px-3.5 py-1.5 rounded-xl text-xs cursor-pointer ${active ? 'pill-active' : 'pill-idle'}">${cat.label} <span class="kpi-number opacity-80">(${catDone}/${catItems.length})</span></button>`;
+        }).join('');
+        pillsBox.querySelectorAll('.fin-cat-pill').forEach(b => b.addEventListener('click', () => {
+          state.finFilter = b.dataset.finCat;
+          saveState();
+          renderFinanceDomain();
+        }));
+      }
+
+      const visibleItems = activeFilter === 'all' ? FINANCE_ROADMAP : FINANCE_ROADMAP.filter(item => item.cat === activeFilter);
       const box = document.getElementById('finance-roadmap-list');
-      box.innerHTML = FINANCE_ROADMAP.map(item => {
+      box.innerHTML = visibleItems.map(item => {
         const ck = !!state.finRoadmapDone[item.id];
-        if (ck) done++;
-        return `<label class="hover-surface editorial-block p-4 flex items-start gap-3.5 cursor-pointer ${ck ? 'opacity-60' : ''}">
-          <input type="checkbox" data-frid="${item.id}" ${ck ? 'checked' : ''} class="fr-cb custom-cb mt-1 shrink-0" />
-          <div class="min-w-0">
-            <div class="text-xs font-bold text-[#34d399]">${item.layer}</div>
-            <div class="font-bold text-sm text-[#f3f5f8] mt-0.5 ${ck ? 'line-through text-[#848f9f]' : ''}">${item.title}</div>
-            <p class="text-xs text-[#bcc5d3] mt-1 leading-relaxed">${item.desc}</p>
+        const accentCls = item.urgent ? 'text-[#fbbf24]' : 'text-[#34d399]';
+        const borderCls = item.urgent && !ck ? 'border-r-2 border-r-[#f59e0b]' : '';
+        return `<div class="hover-surface editorial-block p-4 flex flex-col justify-between gap-3 ${borderCls} ${ck ? 'opacity-60' : ''}">
+          <label class="flex items-start gap-3.5 cursor-pointer">
+            <input type="checkbox" data-frid="${item.id}" ${ck ? 'checked' : ''} class="fr-cb custom-cb mt-1 shrink-0" />
+            <div class="min-w-0">
+              <div class="text-xs font-bold ${accentCls}">${item.layer}</div>
+              <div class="font-bold text-sm text-[#f3f5f8] mt-0.5 ${ck ? 'line-through text-[#848f9f]' : ''}">${item.title}</div>
+              <p class="text-xs text-[#bcc5d3] mt-1 leading-relaxed">${item.desc}</p>
+            </div>
+          </label>
+          <div class="flex items-center justify-end pt-2 border-t border-white/[0.05]">
+            <button type="button" data-send-today="${item.id}" class="send-fin-today btn-tactile hover-surface min-h-[36px] px-3 py-1 rounded-lg editorial-inset text-xs font-semibold text-[#34d399] cursor-pointer">+ ارسال به تسک‌های امروز</button>
           </div>
-        </label>`;
+        </div>`;
       }).join('');
-      document.getElementById('fin-roadmap-progress').textContent = `${done}/${FINANCE_ROADMAP.length} تکمیل`;
       box.querySelectorAll('.fr-cb').forEach(cb => cb.addEventListener('change', () => {
         state.finRoadmapDone[cb.dataset.frid] = cb.checked;
         saveState();
         renderFinanceDomain();
+      }));
+      box.querySelectorAll('.send-fin-today').forEach(btn => btn.addEventListener('click', () => {
+        const item = FINANCE_ROADMAP.find(x => x.id === btn.dataset.sendToday);
+        if (!item) return;
+        const day = state.selectedDay || 'دوشنبه';
+        if (!state.tasksByDay[day]) state.tasksByDay[day] = [];
+        const exists = state.tasksByDay[day].some(t => t.text === item.title);
+        if (exists) {
+          showToast(`این تسک قبلاً در لیست ${day} وجود دارد`);
+          return;
+        }
+        state.tasksByDay[day].push({ id: 't_' + Date.now(), text: item.title, domain: 'کار مالی', done: false });
+        saveState();
+        renderToday();
+        showToast(`به تسک‌های ${day} اضافه شد`);
       }));
 
       const wList = document.getElementById('work-deliverables-list');
